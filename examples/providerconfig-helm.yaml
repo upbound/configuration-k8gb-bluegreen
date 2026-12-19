@@ -6,7 +6,7 @@ kind: Provider
 metadata:
   name: upbound-provider-helm
 spec:
-  package: xpkg.upbound.io/upbound/provider-helm:v1.0.0
+  package: xpkg.upbound.io/upbound/provider-helm:v1.6.0
   runtimeConfigRef:
     apiVersion: pkg.crossplane.io/v1beta1
     kind: DeploymentRuntimeConfig
